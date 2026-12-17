@@ -1,0 +1,10 @@
+var string = "String";
+var number = 12;
+var boolean = true;
+var nul = null;
+var und;
+console.log(string);
+console.log(number);
+console.log(boolean);
+console.log(nul);
+console.log(und);
