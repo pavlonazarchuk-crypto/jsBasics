@@ -1,0 +1,14 @@
+var string = "String";
+var number = 12;
+var boolean = true;
+var nul = null;
+var und;
+var bigInt = 33333333333332222222219888n;
+var symbol = Symbol("symbol");
+console.log(string);
+console.log(number);
+console.log(boolean);
+console.log(nul);
+console.log(und);
+console.log(bigInt);
+console.log(symbol);
